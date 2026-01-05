@@ -1,0 +1,9 @@
+rootProject.name = 'ExpenseService'
+
+include 'app'
+
+dependencyResolutionManagement {
+    repositories {
+        mavenCentral()
+    }
+}
